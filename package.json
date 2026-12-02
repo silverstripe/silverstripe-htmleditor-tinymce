@@ -19,11 +19,13 @@
     "core-js": "^3.26.0",
     "events-polyfill": "^2.1.2",
     "lodash.escaperegexp": "^4.1.2",
+    "prop-types": "^15.8.1",
     "react-load-script": "^0.0.6",
     "tinymce": "^6.2.0"
   },
   "devDependencies": {
-    "@silverstripe/eslint-config": "^2",
+    "@babel/core": "^7.23.9",
+    "@silverstripe/eslint-config": "^2.1.0",
     "@silverstripe/webpack-config": "^3.2.1",
     "@testing-library/dom": "^10.4.0",
     "@testing-library/react": "^16.1.0",
