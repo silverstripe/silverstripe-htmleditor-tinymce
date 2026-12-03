@@ -2200,14 +2200,14 @@ body.tox-dialog__disable-scroll {
   left: 0;
   position: fixed;
   top: 0;
-  z-index: 1200;
+  z-index: 1035;
 }
 .tox.tox-tinymce.tox-fullscreen {
   background-color: transparent;
 }
 .tox-fullscreen .tox.tox-tinymce-aux,
 .tox-fullscreen ~ .tox.tox-tinymce-aux {
-  z-index: 1201;
+  z-index: 1036;
 }
 .tox .tox-help__more-link {
   list-style: none;
