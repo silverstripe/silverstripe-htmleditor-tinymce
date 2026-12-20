@@ -101,7 +101,13 @@ ss.editorWrappers.tinyMCE = (function () {
           self.setHeight(event, height);
         });
         ed.on('ResizeEditor', (event) => {
-          self.setHeight(event, '');
+          // Restores the field's height when the editor has none of its own, such as after leaving fullscreen
+          const containerHeight = ed.getContainer().style.height;
+          if (containerHeight === '' || containerHeight === 'auto') {
+            self.setHeight(event, height);
+          } else {
+            self.setHeight(event, '');
+          }
         });
       };
       return config;
